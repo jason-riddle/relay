@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: relay
+    runtime: docker
+    plan: free
+    region: oregon
+    healthCheckPath: /healthz
+    autoDeploy: false
+    envVars:
+      - key: RELAY_TOKEN_EXAMPLE
+        sync: false
+      - key: RELAY_URL_EXAMPLE
+        sync: false
+      - key: RELAY_TOKEN_NOTIFY
+        sync: false
+      - key: RELAY_APPRISE_NOTIFY
+        sync: false
