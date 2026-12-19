@@ -4,7 +4,6 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY relay ./relay
-COPY routes.json .
 RUN useradd -r -u 10001 relay
 USER relay
 EXPOSE 10000

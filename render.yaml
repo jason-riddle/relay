@@ -1,3 +1,7 @@
+# Targets, client tokens and allowlists are set in the Render dashboard or API:
+#   RELAY_TARGET_<NAME>   Apprise URL(s) for a target
+#   RELAY_TOKEN_<CLIENT>  bearer token for a client
+#   RELAY_ALLOW_<CLIENT>  comma list of targets that client may use
 services:
   - type: web
     name: relay
@@ -6,12 +10,3 @@ services:
     region: oregon
     healthCheckPath: /healthz
     autoDeploy: false
-    envVars:
-      - key: RELAY_TOKEN_EXAMPLE
-        sync: false
-      - key: RELAY_URL_EXAMPLE
-        sync: false
-      - key: RELAY_TOKEN_NOTIFY
-        sync: false
-      - key: RELAY_APPRISE_NOTIFY
-        sync: false
