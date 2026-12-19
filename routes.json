@@ -1,4 +1,0 @@
-{
-  "example": {"type": "http", "token_env": "RELAY_TOKEN_EXAMPLE", "url_env": "RELAY_URL_EXAMPLE"},
-  "notify": {"type": "apprise", "token_env": "RELAY_TOKEN_NOTIFY", "url_env": "RELAY_APPRISE_NOTIFY"}
-}
